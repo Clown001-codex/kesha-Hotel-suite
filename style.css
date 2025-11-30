@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: red; */
+}
+
+.brand a {
+  text-decoration: none;
+  color: black;
+  /* font-size: 12px; */
+}
+
+.brand h1 {
+  font-size: 12px;
+  color: black;
+}
+
+.nav-list ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 20px 0; */
+}
+
+.line {
+  border-bottom: 1px solid;
+}
+
+.lines {
+  border-bottom: 3px solid #e0a437;
+}
+
+.hero {
+  height: 80vh;
+  background-image: url(https://avatars.mds.yandex.net/i?id=67b8d6c906deedb7fab3856a69611fd999a88ae9-5255429-images-thumbs&n=13);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  font-family: "Satoshi", sans-serif;
+  animation: fadeIn 1.2s ease-in-out;
+  /* background-color: black; */
+}
+.listings {
+  height: 50vh;
+  background-image: url(https://avatars.mds.yandex.net/i?id=5a31bf0447e8a6493ea6968d6e4a8c4e3bb59320-5875559-images-thumbs&n=13);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  padding-top: 100px;
+  border-radius: 15px
+}
+.listing-content {
+  max-width: 400px;
+  color: white;
+}
+.listing-content h1 {
+  font-size: 2.5em;
+  font-weight: 500;
+  /* margin-bottom: 20px; */
+}
+.card-body i {
+  font-size: 3em;
+  color: #e0a437;
+  margin-bottom: 12px;
+}
+
+.bs {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* Horizontal, Vertical, Blur, Color */
+  transition: box-shadow 0.3s ease;
+  border-radius: 10px;
+}
+
+.bs:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card-body h5 {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.liness {
+  border-bottom: 5px solid #e0a437;
+  width: 20%;
+  margin: auto;
+}
+
+.card img {
+  width: 80%;
+  border-radius: 15px;
+}
+
+.card {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.clients-box {
+  background: white;
+  color: black;
+  margin-top: 50px;
+  padding: 18px 22px;
+  width: 230px;
+  border-radius: 18px;
+}
+
+.avatars {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatars img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.more {
+  width: 36px;
+  height: 36px;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.discount-box {
+  position: absolute;
+  right: 40px;
+  bottom: 60px;
+  background: white;
+  color: black;
+  padding: 18px;
+  width: 230px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.discount-box img {
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 8px;
+}
+
+i {
+  font-size: 2em;
+  color: #e0a437;
+}
+
+.about-animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease-out;
+}
+
+.about-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .discount-box {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    margin-top: 40px;
+  }
+
+  .clients-box {
+    margin: 30px auto 0;
+    display: none;
+  }
+
+  .hero-content {
+    text-align: left;
+    align-items: flex-start !important;
+  }
+
+  .hero-content h1,
+  .hero-content p,
+  .hero-content button {
+    margin-left: 0 !important;
+  }
+
+  .card-body {
+    text-align: left !important;
+    margin-left: 20px;
+  }
+
+  .card-body h4,
+  .card-body h5 {
+    text-align: left !important;
+  }
+
+  .card-body p,
+  .card-body button {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
+
+}
